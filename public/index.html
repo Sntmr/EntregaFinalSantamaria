@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-commerce Electrónicos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #111;
+      color: #eee;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+    .box {
+      background: #1b1b1b;
+      padding: 20px;
+      border-radius: 8px;
+      min-width: 280px;
+      max-width: 400px;
+    }
+    .product, .cart-item {
+      border-bottom: 1px solid #333;
+      padding: 10px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    button {
+      background: #0d6efd;
+      color: #fff;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0b5ed7;
+    }
+    .total {
+      margin-top: 10px;
+      font-weight: bold;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <h1>E-commerce de Electrónicos</h1>
+
+  <div class="container">
+    <div class="box">
+      <h2>Productos</h2>
+      <div id="products"></div>
+    </div>
+
+    <div class="box">
+      <h2>Carrito</h2>
+      <div id="cart"></div>
+      <div class="total" id="cart-total">Total: $0</div>
+      <button id="empty-cart">Vaciar carrito</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
